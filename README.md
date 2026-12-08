@@ -28,7 +28,7 @@
 
 <h3>🎨 Frontend & UI</h3>
 
-<img src="https://skillicons.dev/icons?i=javascript,html,css&perline=7"/>
+<img src="https://skillicons.dev/icons?i=javascript,html,css&perline=20"/>
 <br>
 
 <br><br>
