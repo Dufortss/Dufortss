@@ -48,7 +48,7 @@
 
 <h3>☁️ Cloud & DevOps</h3>
 
-<img src="https://skillicons.dev/icons?i=vercel,git,github&perline=6"/>
+<img src="https://skillicons.dev/icons?i=vercel,docker,git,github&perline=6"/>
 
 <br>
 
