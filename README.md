@@ -28,7 +28,7 @@
 
 <h3>🎨 Frontend & UI</h3>
 
-<img src="https://skillicons.dev/icons?i=react,nextjs,typescript,javascript,html,css,scss,tailwind,materialui,bootstrap,redux,vite,threejs&perline=7"/>
+<img src="https://skillicons.dev/icons?i=javascript,html,css&perline=7"/>
 <img src="https://img.shields.io/badge/React_Hook_Form-EC5990?style=for-the-badge&logo=reacthookform&logoColor=white"/>
 <br>
 
@@ -36,8 +36,7 @@
 
 <h3>⚙️ Backend & Database</h3>
 
-<img src="https://skillicons.dev/icons?i=nodejs,express,python,fastapi,java,mongodb,jest,mysql,postgres,firebase,supabase&perline=7"/>
-<img src="https://img.shields.io/badge/Mongoose-880000?style=for-the-badge&logo=mongoose&logoColor=white"/>
+<img src="https://skillicons.dev/icons?i=nodejs,express,python,fastapi,mongodb&perline=7"/>
 <br/>
 
 <br><br>
@@ -50,12 +49,10 @@
 
 <h3>☁️ Cloud & DevOps</h3>
 
-<img src="https://skillicons.dev/icons?i=aws,gcp,vercel,netlify,git,github,gitlab,linux&perline=6"/>
+<img src="https://skillicons.dev/icons?i=vercel,git,github,gitlab&perline=6"/>
 
 <br>
 <img src="https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=white"/>
-<img src="https://img.shields.io/badge/Vultr-007BFC?style=for-the-badge&logo=vultr&logoColor=white"/>
-<img src="https://img.shields.io/badge/Cloudinary-3448C5?style=for-the-badge&logo=cloudinary&logoColor=white"/>
 
 <br><br>
 
@@ -69,7 +66,7 @@
 <h3 align="center">🧰 Tools & Workflow</h3>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=arch,linux,windows,vscode,postman,npm,git,github,discord&perline=9"/>
+  <img src="https://skillicons.dev/icons?i=windows,vscode,npm,git,github,discord&perline=9"/>
 </p>
 
 <br/>
