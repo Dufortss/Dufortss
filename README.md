@@ -79,9 +79,7 @@
 
 <div align="center">
 <p align="center">
-  <a href="https://github.com/Dufortss">
-    <img src="https://github-readme-stats.vercel.app/api?username=DufortSS&theme=midnight-purple&show_icons=true&hide_border=true&count_private=true" alt="DufortSS's GitHub Stats" />
-  </a>
+<a href="https://nice-readme.vercel.app/github-stats" target="_blank" rel="noopener noreferrer"><img src="https://helio-github-stats.vercel.app/api?username=DufortSS&custom_title=GitHub+Stats&theme=tokyonight&title_color=ffffff&text_color=ffffff&icon_color=6d0e96&ring_color=7e25a1&border_color=e4e2e2&hide_border=false&locale=pt-br&border_radius=4.5&card_width=466&hide_title=false&hide_rank=false&rank_icon=default&show_icons=true&include_all_commits=false&line_height=25&text_bold=true&disable_animations=false&number_format=short" alt="GitHub Stats" width="466" height="auto" loading="lazy" /></a>
 </p>
  
 | Stats | Most Used Languages |
