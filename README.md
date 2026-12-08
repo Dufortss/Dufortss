@@ -64,7 +64,7 @@
 <h3 align="center">🧰 Tools & Workflow</h3>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=windows,vscode,npm,git,github,discord&perline=9"/>
+  <img src="https://skillicons.dev/icons?i=ubuntu,windows,vscode,npm,git,github,discord&perline=9"/>
 </p>
 
 <br/>
