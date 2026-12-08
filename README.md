@@ -28,7 +28,7 @@
 
 <h3>🎨 Frontend & UI</h3>
 
-<img src="https://skillicons.dev/icons?i=javascript,html,css&perline=7"/>
+<img src="https://skillicons.dev/icons?i=javascript,a,html,a,css&perline=7"/>
 <br>
 
 <br><br>
@@ -48,7 +48,7 @@
 
 <h3>☁️ Cloud & DevOps</h3>
 
-<img src="https://skillicons.dev/icons?i=vercel,docker,dockercompose,git,github&perline=6"/>
+<img src="https://skillicons.dev/icons?i=vercel,docker,git,github&perline=6"/>
 
 <br>
 
