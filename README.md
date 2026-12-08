@@ -28,14 +28,14 @@
 
 <h3>🎨 Frontend & UI</h3>
 
-<img src="https://skillicons.dev/icons?i=javascript,a,html,a,css&perline=7"/>
+<img src="https://skillicons.dev/icons?i=javascript,html,css&perline=7"/>
 <br>
 
 <br><br>
 
 <h3>⚙️ Backend & Database</h3>
 
-<img src="https://skillicons.dev/icons?i=nodejs,a,express,a,mongodb&perline=7"/>
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb&perline=7"/>
 <br/>
 
 <br><br>
