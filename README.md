@@ -35,7 +35,7 @@
 
 <h3>⚙️ Backend & Database</h3>
 
-<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,mongodb&perline=7"/>
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb&perline=7"/>
 <br/>
 
 <br><br>
