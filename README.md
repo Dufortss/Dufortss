@@ -29,14 +29,13 @@
 <h3>🎨 Frontend & UI</h3>
 
 <img src="https://skillicons.dev/icons?i=javascript,html,css&perline=7"/>
-<img src="https://img.shields.io/badge/React_Hook_Form-EC5990?style=for-the-badge&logo=reacthookform&logoColor=white"/>
 <br>
 
 <br><br>
 
 <h3>⚙️ Backend & Database</h3>
 
-<img src="https://skillicons.dev/icons?i=nodejs,express,python,fastapi,mongodb&perline=7"/>
+<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,mongodb&perline=7"/>
 <br/>
 
 <br><br>
@@ -49,7 +48,7 @@
 
 <h3>☁️ Cloud & DevOps</h3>
 
-<img src="https://skillicons.dev/icons?i=vercel,git,github,gitlab&perline=6"/>
+<img src="https://skillicons.dev/icons?i=vercel,git,github&perline=6"/>
 
 <br>
 <img src="https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=white"/>
